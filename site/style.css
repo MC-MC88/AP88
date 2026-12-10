@@ -1,0 +1,41 @@
+:root{--bg:#0b132b;--surface:#1c2541;--primary:#5bc0be;--on:#0b132b;--text:#fff;--sub:#8d99ae}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:400 18px/1.6 "Space Grotesk",system-ui,sans-serif;transition:background .5s,color .5s}
+header,section,footer{max-width:1040px;margin:auto;padding-inline:22px}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:18px;font-size:1.4rem}
+header span{color:var(--primary)}
+section{padding-block:84px;border-top:1px solid color-mix(in srgb,var(--sub) 25%,transparent)}
+h1{font-weight:700;font-size:clamp(2.8rem,8vw,5.6rem);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+h2{font-weight:700;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:26px;text-wrap:balance}
+h3{color:var(--primary);margin-bottom:4px}
+p{max-width:58ch;color:var(--sub)}
+a{color:inherit}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;border:0;padding-top:34px}
+.hero>div{flex:1 1 420px}
+.hero p{margin:22px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+button{font:inherit;font-size:.9rem;color:var(--text);background:var(--surface);border:0;border-radius:99px;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--primary);color:var(--on)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+.get{display:inline-block;margin-top:22px;background:var(--primary);color:var(--on);font-weight:700;text-decoration:none;border-radius:16px;padding:16px 30px}
+.get.small{margin:0;padding:8px 18px;font-size:1rem}
+small,figcaption{display:block;color:var(--sub);font-size:.9rem;margin-top:10px}
+figure{margin:auto;text-align:center}
+.phone{width:290px;height:560px;border:8px solid var(--surface);border-radius:42px;padding:34px 20px 20px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:var(--bg);box-shadow:0 40px 90px #0006;transition:background .5s,border-color .5s}
+.lockicon{width:54px;height:54px;border-radius:16px;background:var(--surface);display:grid;place-items:center}
+.lockicon::before{content:"";width:26px;height:26px;border-radius:50%;background:var(--primary)}
+.lockname{font-weight:700;font-size:1.15rem}
+.dots{display:flex;gap:12px;height:20px}
+.dots i{width:13px;height:13px;border-radius:50%;background:var(--primary)}
+.phone.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.pad{display:grid;grid-template-columns:repeat(3,56px);gap:10px}
+.pad button{height:56px;border-radius:50%;padding:0;font-size:1.2rem;font-weight:500}
+.list>div{padding:22px 0;border-top:1px solid color-mix(in srgb,var(--sub) 25%,transparent)}
+.band{max-width:none;background:var(--primary);padding-inline:max(22px,calc((100% - 996px)/2))}
+.band h2,.band p{color:var(--on)}
+ol{padding-left:22px;font-size:1.2rem;color:var(--sub)}
+li{margin-bottom:10px}
+footer{padding-block:40px;color:var(--sub)}
+footer a{margin-left:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
