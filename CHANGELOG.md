@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.2] - 2026-12-11
+
+### Changed
+- A cleaner README with illustrations.
+- The website deploys with every release.
+
 ## [2.0.0] - 2026-12-10
 
 ### Added
