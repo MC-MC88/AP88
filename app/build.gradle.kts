@@ -12,8 +12,8 @@ android {
         applicationId = "com.mc88.applock88"
         minSdk = 26
         targetSdk = 35
-        versionCode = 20002
-        versionName = "2.0.2"
+        versionCode = 20100
+        versionName = "2.1.0"
     }
 
     signingConfigs {
